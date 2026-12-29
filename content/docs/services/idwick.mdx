@@ -1,0 +1,22 @@
+---
+title: idwick
+description: Lightweight, self-hosted OpenID Connect (OIDC) Identity Provider written in Rust with Passkeys, 2FA, ForwardAuth, and single-file SQLite mode.
+category: Authentication
+---
+
+# idwick
+
+**idwick** is a lightweight, self-hosted OpenID Connect (OIDC) and OAuth 2.1 Identity Provider written in Rust (~18 MB RAM, zero telemetry).
+
+## Features
+
+- **Single-container SQLite WAL mode** with zero external database dependencies (or optional PostgreSQL 16+ and Valkey 9).
+- **Standards-compliant OIDC 1.0**: mandatory PKCE (`S256`), `EdDSA`/`ES256`/`RS256` JWKS with zero-downtime key rotation, refresh-token reuse detection, Back-Channel Logout, Device Flow, Client Credentials (M2M), and Step-Up authentication (`acr_values` and `max_age`).
+- **Flexible authentication**: Passkeys (WebAuthn), TOTP and Email 2FA, Magic Links, Argon2id passwords with HIBP checks, Google, GitHub, Discord, Apple, custom OIDC, and Telegram.
+- **Homelab-ready**: Caddy/Nginx/Traefik ForwardAuth, one-click OIDC app presets (Grafana, Forgejo, Nextcloud, OpenCloud, Immich, Outline, Portainer), and optional offline MaxMind GeoIP.
+
+## Links
+
+- [Website](https://idwick.nvclab.com)
+- [GitHub Repository](https://github.com/NvcLab/idwick)
+- [Live Demo](https://id.nvclab.com)
